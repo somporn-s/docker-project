@@ -5,7 +5,8 @@ services:
     container_name: postgres
     restart: always
     environment:
-      POSTGRES_PASSWORD: password
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: rootPassword
     ports:
       - "5432:5432"
     volumes:
@@ -18,13 +19,13 @@ services:
     container_name: pgadmin
     restart: always
     environment:
-      PGADMIN_DEFAULT_EMAIL: admin@example.com
-      PGADMIN_DEFAULT_PASSWORD: admin
+      PGADMIN_DEFAULT_EMAIL: admin@gmail.com
+      PGADMIN_DEFAULT_PASSWORD: adminPassword
     ports:
       - "5050:80"
     networks:
       - pg_network
 
-  networks:
-    pg_network:
-      driver: bridge
+networks:
+  pg_network:
+    driver: bridge
