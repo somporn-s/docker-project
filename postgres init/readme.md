@@ -11,4 +11,5 @@ password: admin // กำหนดเอง
 วิธีติดตั้ง
 เปิด docker ให้พร้อมใช้งาน
 เข้ามายัง folder นี้
-สั่งใน terminal "docker compose up -d"
+สั่งใน terminal "docker compose -p postgres-service up -d"
+เข้าใช้งาน pgadmin และเชื่อมต่อไป postgres db
