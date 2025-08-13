@@ -1,11 +1,11 @@
 postgres DB
 username: postgres // default
-password: password // เรากำหนดเอง
+password: passwordDB // เรากำหนดเอง
 value: "D:/Docker Store/postgreSQL" // กำหนดที่เก็บข้อมูลเอง
 
 pgadmin (postgres DB management)
 username: admin@example.com // กำหนดเอง
-password: admin // กำหนดเอง
+password: passwordAdmin // กำหนดเอง
 เข้าใช้งานโดย [localhost](http://localhost:5050/)
 
 วิธีติดตั้ง
